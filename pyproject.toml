@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cuacaplain"
+version = "0.1.0"
+description = "Prakiraan cuaca per kelurahan/desa dari data terbuka BMKG, tanpa dependensi"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+cuacaplain = "cuacaplain.cli:main"
+
+[tool.setuptools]
+packages = ["cuacaplain"]
