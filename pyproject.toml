@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cuacaplain"
-version = "0.1.0"
+version = "0.1.1"
 description = "Prakiraan cuaca per kelurahan/desa dari data terbuka BMKG, tanpa dependensi"
 readme = "README.md"
 requires-python = ">=3.9"
